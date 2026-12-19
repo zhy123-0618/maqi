@@ -1,0 +1,47 @@
+<svg viewBox="0 0 492 226" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="shirt" x1="0" y1="0" x2=".82" y2="1"><stop stop-color="#faffed"/><stop offset="1" stop-color="#e3f2d6"/></linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#e5fc8d"/><stop offset="1" stop-color="#b6e878"/></linearGradient>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c6f6d4" opacity=".32"/></pattern>
+  <path id="body" d="M-24 1 -56 9 -91 49 -61 73 -48 57 -48 146 Q-7 152 48 146 L48 57 61 73 91 49 56 9 24 1 Q13 23 0 22 Q-15 22-24 1Z"/>
+  <path id="hanger" d="M-8-25C-8-38 10-37 10-27 10-20 0-20 0-13V-7L55 17Q62 20 55 22H-55Q-62 20-55 17L0-7"/>
+  <path id="star" d="M0-9 Q1-1 9 0 Q1 1 0 9 Q-1 1-9 0 Q-1-1 0-9Z"/>
+ </defs>
+ <path d="M10 248 242 0H516V248Z" fill="#268270" opacity=".12"/>
+ <circle cx="289" cy="143" r="177" stroke="#b4eac9" opacity=".18"/>
+ <circle cx="289" cy="143" r="164" stroke="#b4eac9" opacity=".18"/>
+ <circle cx="289" cy="143" r="151" stroke="#b4eac9" opacity=".18"/>
+ <path d="M57 183Q150 12 458 54" stroke="#aacdb7" stroke-width="1.3" stroke-dasharray="4 7" opacity=".55"/>
+ <path d="M32 125H158V218H32Z M365 15H449V86H365Z" fill="url(#dots)"/>
+ <g transform="translate(320 58) rotate(13) scale(.85)" stroke-linejoin="round">
+   <use href="#hanger" stroke="#ffe9c2" stroke-width="4"/>
+   <path d="M-29 0Q0-9 29 0L0 37Z" fill="#6c9f56"/>
+   <use href="#body" fill="#092f26" transform="translate(2 6)" opacity=".32"/>
+   <use href="#body" fill="url(#lime)" stroke="#103f34" stroke-width="2.5"/>
+   <path d="M-24 0Q-3 32 24 0M-50 140Q0 146 48 140M-55 10-48 58M55 10 48 58" stroke="#79ac5a" stroke-width="2.1"/>
+   <path d="M-27 0Q-3 39 27 0" stroke="#214b41" stroke-width="6.5"/>
+   <path d="M-84 42-54 66 M84 42 54 66" stroke="#265844" stroke-width="6"/>
+   <path d="M11 45 23 34 32 45 23 57Z" fill="#215642"/><path d="M15 45H29M23 38V53" stroke="#d0f09a" stroke-width="2"/>
+   <path d="M48 56Q44 87 38 94L43 88 45 143 48 145Z" fill="#588952" opacity=".26"/>
+ </g>
+ <g transform="translate(208 49) rotate(-10)" stroke-linejoin="round">
+   <use href="#hanger" stroke="#ffe9c2" stroke-width="3.7"/>
+   <path d="M-26 1 Q0-7 26 1L22 26H-22Z" fill="#91a995" stroke="#193e35" stroke-width="2"/>
+   <use href="#body" transform="translate(-2 7)" fill="#062f26" opacity=".45"/>
+   <use href="#body" fill="url(#shirt)" stroke="#103f34" stroke-width="2.25"/>
+   <path d="M-47 58 -44 106 -37 87 -42 132 -31 147 -47 145Z M47 55 42 113 36 100 39 146 47 145Z" fill="#cadebe"/>
+   <path d="M-54 9-46 55M54 9 46 55M-46 139Q3 146 46 139" stroke="#9dba9b" stroke-width="1.5"/>
+   <path d="M-25 1Q-4 41 25 1" stroke="#0c5e48" stroke-width="8"/>
+   <path d="M-25 1Q-4 41 25 1" stroke="#f2fbdc" stroke-width="1.5"/>
+   <path d="M-86 43 -56 67M86 43 56 67" stroke="#12674e" stroke-width="7"/>
+   <path d="M-78 35 -50 57M78 35 50 57" stroke="#12674e" stroke-width="2.5"/>
+   <g fill="#0e5e47">
+    <path d="M-31 62-20 53H-10V97H-5V107H-29V97H-22V67L-31 73Z"/>
+    <path d="M2 60 9 53H29L36 60V79L14 94V97H26V92H36V107H2V88L24 73V63H14V72H2Z"/>
+   </g>
+   <path d="m-15 119 30 0M-11 124H11" stroke="#678d74" stroke-width="2.2"/>
+   <rect x="25" y="126" width="14" height="8" rx="1" stroke="#5f836c" stroke-width="1.2"/><path d="M28 130H36" stroke="#5f836c" stroke-width="1.3"/>
+ </g>
+ <g fill="#d5ee8b"><use href="#star" transform="translate(90 75) scale(1.18)"/><use href="#star" transform="translate(417 153) scale(1.27)"/><use href="#star" transform="translate(440 131) scale(.56)"/></g>
+ <path d="m77 114-9 3m11 6-7 6m18-1-4 8" stroke="#c5dcc1" stroke-width="2.7" stroke-linecap="round"/>
+</svg>

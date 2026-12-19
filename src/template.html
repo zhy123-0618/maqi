@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="color-scheme" content="light">
+<title>码齐 · 班服收码助手</title>
+<link rel="icon" href="data:image/svg+xml,%%FAVICON%%">
+<style>%%CSS%%</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner">
+  <div class="brand">%%LOGO%%<b>码齐</b><i></i><span>班服收码助手</span></div>
+  <div class="tools">
+    <span id="storage" class="save-info" role="status"></span>
+    <button class="tool" data-do="backup" title="本地备份、导入与清除"><i data-icon="Archive"></i><span>备份管理</span></button>
+    <button class="tool" data-do="help" title="查看使用帮助"><i data-icon="CircleHelp"></i><span>使用帮助</span></button>
+    <button class="primary new" data-do="new"><i data-icon="Plus"></i>新建收码单</button>
+  </div>
+</div></header>
+<main class="wrap" id="main">
+  <aside id="warning" role="alert" hidden></aside>
+  <section class="hero" aria-label="收码进度">
+    <div class="hero-content">
+      <div class="titleline"><h1 id="title"></h1><span id="demo" class="demo">演示</span><button class="hero-edit" data-do="edit" aria-label="修改收码单" title="编辑标题、名单和接龙"><i data-icon="PencilLine"></i></button></div>
+      <div class="progress-info"><div class="metric"><b id="confirmed"></b><span id="total"></span><strong>人已确认</strong></div><span id="percent"></span></div>
+      <div class="track" id="track" role="progressbar" aria-label="已确认比例" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="art" aria-hidden="true">%%ART%%</div>
+  </section>
+  <div class="workspace">
+    <section class="panel people" aria-labelledby="checksHeading">
+      <div class="panel-heading"><h2 id="checksHeading">名单核对</h2>
+        <div class="actions"><button class="link-button" data-do="edit"><i data-icon="ClipboardPaste"></i>粘贴名单与接龙</button><button class="outline" data-do="remind" id="reminder"><i data-icon="Copy"></i>复制提醒</button></div>
+      </div>
+      <div class="filters">
+        <div class="tabs" id="tabs" role="group" aria-label="过滤名单"></div>
+        <label class="find"><i data-icon="Search"></i><input type="search" id="search" placeholder="搜索姓名" aria-label="搜索姓名" maxlength="24"></label>
+      </div>
+      <div id="rows"></div>
+      <div id="bottomHint" class="bottom-hint"></div>
+    </section>
+    <section class="panel order" aria-labelledby="orderHeading">
+      <div class="panel-heading"><h2 id="orderHeading">订货单预览</h2><span id="mode"></span></div>
+      <div id="chart" aria-label="按尺码统计已确认件数"></div>
+      <div class="order-footer">
+        <div class="quantity"><span id="quantityLabel">已确认合计</span><div><strong id="sum"></strong> 件</div></div>
+        <button class="primary wide" id="export" data-do="order"><i data-icon="Download"></i>导出订货单</button>
+        <div id="exportHelp"></div>
+      </div>
+    </section>
+  </div>
+  <footer><span><i data-icon="ShieldCheck"></i>名单只在本机处理，订货单仅含尺码和件数</span><button class="tool" data-do="help">码齐 v1.0.0</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<noscript>请用启用 JavaScript 的浏览器打开本地程序。</noscript>
+<script>%%ENGINE%%</script>
+<script>const ICONS=%%ICONS%%; const DEMO=%%DEMO%%;
+%%APP%%</script>
+<!--
+%%LICENSE%%
+-->
+</body>
+</html>
